@@ -1,16 +1,14 @@
-## Hi there 👋
+# Good morning, I'm RubyFox28607 🛠️
 
-<!--
-**RubyFox28607/RubyFox28607** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Open-source maintainer · Fixing bugs and making coffee
 
-Here are some ideas to get you started:
+> Code is poetry. Backend engineer 🧩
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do outside of code?**
+Loves birdwatching. Collecting hobbies faster than time.
+
+**What do you work with?**
+`Go` · `OCaml` · `Python & PyTorch` · `C++` · `SQL & PostgreSQL` · `Python & FastAPI`.
+
+**What do you do?**
+I'm a open-source maintainer. Ctrl+C, Ctrl+V enthusiast. Based in Sao Paulo, Brazil.
